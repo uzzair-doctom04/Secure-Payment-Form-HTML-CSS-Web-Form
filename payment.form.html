@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Payment form</title>
+    
+</head>
+<body>
+    <div class="container">
+    <form action="" method="get">
+        <h1>Payment Form</h1>
+        <hr>
+        <h2>Contact Information</h2>
+        
+        <p>Name: *<input type="text" required name="Name" placeholder="Uzzair Sheikh"></p>
+        
+
+        <fieldset>
+            <legend>Gender</legend>
+        <p>
+            male <input type="radio" name="gender" id="male"required>
+            female <input type="radio" name="gender" id="female"required>
+        </p>
+    </fieldset>
+    <p>Address:*<textarea name="Address" id="Address" cols="0100" rows="8" placeholder="Enter your address"></textarea></p>
+    <p>Email: *<input type="Email"n ame="Email" id="email"required placeholder="xyz@gmail.com"></p>
+    <p>Pincode: *<input type="Number" name="Pincode" id="pincode"required placeholder="123456"></p>
+    <h2>Payment Information</h2>
+    <P>Card Type:*
+        <select name="Card Type" id="card type">
+            <option value="">--select a card type--</option>
+            <option value="visa">visa</option>
+            <option value="mastercard">mastercard</option>
+            <option value="rupay">rupay</option>
+        </select>    </P>
+        <p>
+            Card Number *<input type="Number" name="Card Number" id="Card Number"required placeholder="1111-2222-3333-4444">
+        </p>
+            <p>
+                Expiration Date: *<input type="Date" name="Exp Date" id="ExpDate"required placeholder="dd-mm-yyyy">
+            </p>
+            <p>CVV* <input type="Password" name="CVV" id="CVV"required placeholder="123"></p>
+            <input type="submit" value="Pay Now">
+        
+    </form>
+</div>
+</body>
+</html>
